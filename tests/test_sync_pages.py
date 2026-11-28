@@ -169,6 +169,11 @@ class PageTests(unittest.TestCase):
         with self.assertRaises(m.ArchiveError):
             m.url_ok('https://www.cnipa.gov.cn.evil.example/art/2025/11/13/art_74_202560.html')
 
+    def test_reviewed_playwrights_realm_stage_directions_host_and_unreviewed_lookalike(self):
+        m.url_ok('https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions')
+        with self.assertRaises(m.ArchiveError):
+            m.url_ok('https://www.playwrightsrealm.org.evil.example/aspiring-playwrights-articles/format-and-function-3-stage-directions')
+
     def test_symlink_output_rejected(self):
         outside = self.root/'outside'
         outside.mkdir()

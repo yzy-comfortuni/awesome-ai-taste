@@ -350,6 +350,10 @@
 
   **规则：** 跨地点蒙太奇先用连续短场景呈现：每次换地点只写场景标题和一两句动作；读者能看出这段快剪时，不必再加 `MONTAGE` 标记。[出处](https://johnaugust.com/2004/formatting-a-montage-sequence)
 
+- [Form(at) and Function 3: Stage Directions](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions) — Corey Atkins 以正反例讨论舞台剧舞台指示的取舍，涉及布景、演员表演与调度；主要适用于英语舞台剧，不是影视剧本格式规范。[正文](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions)
+
+  **规则：** 逐条检查舞台指示：若它只替导演规定走位、替设计师指定无关细节，或替演员规定不影响理解的语气，就改写为人物欲望、障碍或动作骨架；保留读者理解场景所必需的信息，并给合作者留下诠释空间。[出处](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions#what-not-to-include-in-your-stage-directions)
+
 ## 图表与图解
 
 - [Write helpful alt text](https://developers.google.com/tech-writing/accessibility/self-study/write-alt-text) — Google 技术写作课程用同图不同语境及过短／过长的正反例指导图片替代文本；适用于网页、技术文档和图表，不等于完整的无障碍合规测试。[正文](https://developers.google.com/tech-writing/accessibility/self-study/write-alt-text)

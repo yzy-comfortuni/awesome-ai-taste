@@ -4,7 +4,7 @@
 
 文体与任务优先。改稿保留事实、限定和完成状态；来源中的角色、权限与强制流程不自动继承。
 
-<!-- catalog-count: 104 -->
+<!-- catalog-count: 105 -->
 
 [界面](vendor/tasks/界面设计.md) · [文字](vendor/tasks/文字表达.md) · [工程文档](vendor/tasks/软件工程文档.md) · [图表](vendor/tasks/图表与图解.md) · [演示](vendor/tasks/演示文稿.md) · [海报](vendor/tasks/学术海报.md) · [动画](vendor/tasks/动画与视频.md)
 
@@ -109,6 +109,10 @@
 - [CNIPA《专利审查指南》2026 修订：AI 模型披露](https://www.cnipa.gov.cn/art/2025/11/13/art_74_202560.html) — 国家知识产权局令第84号（2026年1月1日起施行）对 AI／算法发明说明书的模型构建、训练参数及场景输入输出披露要求；限中国发明专利审查，不是法律意见或授权保证。[正文](https://www.cnipa.gov.cn/art/2025/11/13/art_74_202560.html)
 
   **规则：** 若方案涉及模型构建或训练，说明书一般应写清必要模块、层级／连接、训练步骤和参数；若模型用于具体领域或场景，还应说明场景结合方式及输入、输出数据的设置关系，不能只写“使用模型得到结果”。[出处](https://www.cnipa.gov.cn/art/2025/11/13/art_74_202560.html)
+
+- [Form(at) and Function 3: Stage Directions](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions) — Corey Atkins 以正反例讨论舞台剧舞台指示的取舍，涉及布景、演员表演与调度；主要适用于英语舞台剧，不是影视剧本格式规范。[正文](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions)
+
+  **规则：** 逐条检查舞台指示：若它只替导演规定走位、替设计师指定无关细节，或替演员规定不影响理解的语气，就改写为人物欲望、障碍或动作骨架；保留读者理解场景所必需的信息，并给合作者留下诠释空间。[出处](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions#what-not-to-include-in-your-stage-directions)
 
 [完整目录](CATALOG.md) · [使用说明](USAGE.md) · [可选示例](examples/README.md) · [勘误](ERRATA.md)
 
