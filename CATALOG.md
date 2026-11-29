@@ -138,6 +138,10 @@
 
   **规则：** 为带默认行为的请求字段写清“未传时会怎样”，不能只列字段类型；例如 `page_size` 省略时默认 50，就应在字段注释中写明。[出处](https://github.com/aip-dev/google.aip.dev/blob/master/aip/general/0192.md)
 
+- [Keep a Changelog 2.0](https://github.com/olivierlacan/keep-a-changelog) — Olivier Lacan 的软件变更日志写作约定，按用户影响整理六类变更，并区分持续记录与单次发布说明；适用于软件项目 CHANGELOG，不是发布公告模板。[正文](https://github.com/olivierlacan/keep-a-changelog/blob/main/source/en/2.0.0/index.html.md) · [MIT 许可](https://github.com/olivierlacan/keep-a-changelog/blob/main/LICENSE)
+
+  **规则：** 功能计划移除时，先在一个版本的 `Deprecated` 项中写明预计移除的版本；只在后续版本真正删除时列为 `Removed`，让用户有时间迁移。[出处](https://keepachangelog.com/en/2.0.0/#ignoring-deprecations)
+
 ## 专利写作
 
 - [WIPO Patent Drafting Manual](https://www.wipo.int/publications/en/details.jsp?id=4706) — 世界知识产权组织的专利撰写手册，用实例讲权利要求层次、术语、说明书支持与附图；适合跨法域起草训练，具体申请仍须核对目标专利局现行规则。[说明书支持（第六单元第 10 节）](https://www.wipo.int/edocs/pubdocs/zh/wipo-pub-867-23-zh-wipo-patent-drafting-manual.pdf#page=108) <!-- article-copy --> · [Markdown 阅读索引](vendor/articles/wipo-patent-drafting-manual.md)<!-- /article-copy -->

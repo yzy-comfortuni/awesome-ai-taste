@@ -4,7 +4,7 @@
 
 文体与任务优先。改稿保留事实、限定和完成状态；来源中的角色、权限与强制流程不自动继承。
 
-<!-- catalog-count: 105 -->
+<!-- catalog-count: 106 -->
 
 [界面](vendor/tasks/界面设计.md) · [文字](vendor/tasks/文字表达.md) · [工程文档](vendor/tasks/软件工程文档.md) · [图表](vendor/tasks/图表与图解.md) · [演示](vendor/tasks/演示文稿.md) · [海报](vendor/tasks/学术海报.md) · [动画](vendor/tasks/动画与视频.md)
 
@@ -65,6 +65,10 @@
 - [Google AIP-192 — Documentation](https://google.aip.dev/192) — Google API Improvement Proposals 对 Protocol Buffers 公共接口注释的写作要求，聚焦默认值与行为边界；适用于 proto API 参考文档，不是所有 REST 接口的强制规范。[正文](https://github.com/aip-dev/google.aip.dev/blob/master/aip/general/0192.md)
 
   **规则：** 为带默认行为的请求字段写清“未传时会怎样”，不能只列字段类型；例如 `page_size` 省略时默认 50，就应在字段注释中写明。[出处](https://github.com/aip-dev/google.aip.dev/blob/master/aip/general/0192.md)
+
+- [Keep a Changelog 2.0](https://github.com/olivierlacan/keep-a-changelog) — Olivier Lacan 的软件变更日志写作约定，按用户影响整理六类变更，并区分持续记录与单次发布说明；适用于软件项目 CHANGELOG，不是发布公告模板。[正文](https://github.com/olivierlacan/keep-a-changelog/blob/main/source/en/2.0.0/index.html.md) · [MIT 许可](https://github.com/olivierlacan/keep-a-changelog/blob/main/LICENSE)
+
+  **规则：** 功能计划移除时，先在一个版本的 `Deprecated` 项中写明预计移除的版本；只在后续版本真正删除时列为 `Removed`，让用户有时间迁移。[出处](https://keepachangelog.com/en/2.0.0/#ignoring-deprecations)
 
 - [June Jordan’s Guidelines for Critiquing a Poem](https://poets.org/june-jordans-guidelines-critiquing-poem) — June Jordan 的诗稿评议讲义，先辨表达目的与成败，再检查语言和节奏；2026 年书籍选摘，主要面向英语诗歌，不将作者对系动词、标点的偏好当通则。[正文](https://poets.org/june-jordans-guidelines-critiquing-poem)
 
