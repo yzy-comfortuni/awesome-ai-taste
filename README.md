@@ -8,7 +8,7 @@
 
 [界面](vendor/tasks/界面设计.md) · [文字](vendor/tasks/文字表达.md) · [工程文档](vendor/tasks/软件工程文档.md) · [图表](vendor/tasks/图表与图解.md) · [演示](vendor/tasks/演示文稿.md) · [海报](vendor/tasks/学术海报.md) · [动画](vendor/tasks/动画与视频.md)
 
-[专利](vendor/tasks/专利写作.md) · [论文](vendor/tasks/学术论文.md) · [科研项目申请](CATALOG.md#科研项目申请) · [小说](vendor/tasks/小说写作.md) · [诗歌](vendor/tasks/诗歌写作.md) · [歌词](vendor/tasks/歌词写作.md) · [剧本](vendor/tasks/剧本写作.md)
+[专利](vendor/tasks/专利写作.md) · [论文](vendor/tasks/学术论文.md) · [科研项目申请](vendor/tasks/科研项目申请.md) · [小说](vendor/tasks/小说写作.md) · [诗歌](vendor/tasks/诗歌写作.md) · [歌词](vendor/tasks/歌词写作.md) · [剧本](vendor/tasks/剧本写作.md)
 
 - [Ten simple rules for writing a technical book](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011305) — 技术教学图书的内容试讲与修订，适用于编程及英文技术教程，不是通用软件 README 模板。[正文](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011305)
 
