@@ -2,7 +2,7 @@
 
 [返回首页](README.md)。按任务查阅；每项包含用途、具体规则和原文出处。[使用说明](USAGE.md)、[示例](examples/README.md)和[勘误](ERRATA.md)按需查阅。
 
-[界面设计](#界面设计) · [文字表达](#文字表达) · [软件工程文档](#软件工程文档) · [专利写作](#专利写作) · [学术论文](#学术论文) · [小说写作](#小说写作) · [诗歌写作](#诗歌写作) · [歌词写作](#歌词写作) · [剧本写作](#剧本写作) · [图表与图解](#图表与图解) · [动画与视频](#动画与视频) · [演示文稿](#演示文稿) · [学术海报](#学术海报)
+[界面设计](#界面设计) · [文字表达](#文字表达) · [软件工程文档](#软件工程文档) · [专利写作](#专利写作) · [学术论文](#学术论文) · [科研项目申请](#科研项目申请) · [小说写作](#小说写作) · [诗歌写作](#诗歌写作) · [歌词写作](#歌词写作) · [剧本写作](#剧本写作) · [图表与图解](#图表与图解) · [动画与视频](#动画与视频) · [演示文稿](#演示文稿) · [学术海报](#学术海报)
 
 ## 界面设计
 
@@ -245,6 +245,12 @@
 - [Limited by our limitations](https://pmc.ncbi.nlm.nih.gov/articles/PMC6684501/) — Paula T. Ross 与 Nikki L. Bibler Zaidi 用具体研究示例拆解局限讨论，区分研究设计、数据收集、分析与结果效度，并给出从识别、解释影响到替代方案和减轻措施的写法；案例主要来自医学教育研究，不是期刊通用格式。[正文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6684501/)
 
   **规则：** 对每项重要局限，写明其来源、对结果或结论的影响、可考虑的替代方法，以及已采取的减轻措施；不要只罗列“小样本”等标签。[出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC6684501/)
+
+## 科研项目申请
+
+- [Ten simple rules to leverage large language models for getting grants](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863) — Elizabeth Seckel、Brandi Y. Stephens 与 Fatima Rodriguez 的英文科研资助申请 AI 辅助指南，涵盖政策核对、隐私、初稿、逐节反馈与事实核验；资助方政策示例截至 2024 年，实际申请须以当期公告为准。[正文](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863) · [CC BY 4.0](https://journals.plos.org/ploscompbiol/s/licenses-and-copyright)
+
+  **规则：** 先由申请人自己写出每节初稿，再让模型针对该节给修改建议；不要让模型从几句想法直接代写申请书。[出处](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863)
 
 ## 小说写作
 
