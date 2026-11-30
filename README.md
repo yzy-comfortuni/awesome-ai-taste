@@ -4,11 +4,11 @@
 
 文体与任务优先。改稿保留事实、限定和完成状态；来源中的角色、权限与强制流程不自动继承。
 
-<!-- catalog-count: 106 -->
+<!-- catalog-count: 107 -->
 
 [界面](vendor/tasks/界面设计.md) · [文字](vendor/tasks/文字表达.md) · [工程文档](vendor/tasks/软件工程文档.md) · [图表](vendor/tasks/图表与图解.md) · [演示](vendor/tasks/演示文稿.md) · [海报](vendor/tasks/学术海报.md) · [动画](vendor/tasks/动画与视频.md)
 
-[专利](vendor/tasks/专利写作.md) · [论文](vendor/tasks/学术论文.md) · [小说](vendor/tasks/小说写作.md) · [诗歌](vendor/tasks/诗歌写作.md) · [歌词](vendor/tasks/歌词写作.md) · [剧本](vendor/tasks/剧本写作.md)
+[专利](vendor/tasks/专利写作.md) · [论文](vendor/tasks/学术论文.md) · [科研项目申请](CATALOG.md#科研项目申请) · [小说](vendor/tasks/小说写作.md) · [诗歌](vendor/tasks/诗歌写作.md) · [歌词](vendor/tasks/歌词写作.md) · [剧本](vendor/tasks/剧本写作.md)
 
 - [Ten simple rules for writing a technical book](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011305) — 技术教学图书的内容试讲与修订，适用于编程及英文技术教程，不是通用软件 README 模板。[正文](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011305)
 
@@ -117,6 +117,10 @@
 - [Form(at) and Function 3: Stage Directions](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions) — Corey Atkins 以正反例讨论舞台剧舞台指示的取舍，涉及布景、演员表演与调度；主要适用于英语舞台剧，不是影视剧本格式规范。[正文](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions)
 
   **规则：** 逐条检查舞台指示：若它只替导演规定走位、替设计师指定无关细节，或替演员规定不影响理解的语气，就改写为人物欲望、障碍或动作骨架；保留读者理解场景所必需的信息，并给合作者留下诠释空间。[出处](https://www.playwrightsrealm.org/aspiring-playwrights-articles/format-and-function-3-stage-directions#what-not-to-include-in-your-stage-directions)
+
+- [Ten simple rules to leverage large language models for getting grants](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863) — Elizabeth Seckel、Brandi Y. Stephens 与 Fatima Rodriguez 的英文科研资助申请 AI 辅助指南，涵盖政策核对、隐私、初稿、逐节反馈与事实核验；资助方政策示例截至 2024 年，实际申请须以当期公告为准。[正文](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863) · [CC BY 4.0](https://journals.plos.org/ploscompbiol/s/licenses-and-copyright)
+
+  **规则：** 先由申请人自己写出每节初稿，再让模型针对该节给修改建议；不要让模型从几句想法直接代写申请书。[出处](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863)
 
 [完整目录](CATALOG.md) · [使用说明](USAGE.md) · [可选示例](examples/README.md) · [勘误](ERRATA.md)
 
