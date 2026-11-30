@@ -1238,6 +1238,30 @@
       "reviewed_on": "2026-11-29",
       "scope_note": "仅依据 Corey Atkins 于 2025-06-13 发布的单页文章撰写独立中文编辑摘要；不复制英文正文、剧本片段、图片或整站内容。内容针对舞台剧舞台指示与制作协作，主要适用于英语舞台剧写作和修订，不是影视剧本格式规范或普遍强制标准。开场及新场景说明、静默动作场景、需要澄清潜台词的段落可以需要更长或更具体的指示；不把“通常简短”理解为一律删光。未确认全文再利用许可，全文 Markdown 仍有缺口。",
       "summary": "## 中文编辑摘要\n\nCorey Atkins 把舞台指示视为写作者与未来导演、演员、设计师之间的协作提示。过多规定布景细节、演员语气和具体走位，容易把制作选择封死；与其写每个人从哪边进场、坐在哪里，不如交代人物想要什么、冲突卡在哪里，以及动作的关键骨架。文章以肢体冲突场景为例，说明应先写清冲突关系和动作结果，不必逐步编排每个动作。\n\n舞台指示并非越少越好：开场或新场景的说明可以较完整地交代环境、人物与当下动作；后续通常应简洁，提供观众能看到或听到的动作，也可补充舞台上无声发生的必要心理活动。高度肢体化或静默场景可能需要更密的指示。台词语气提示则只在理解说话对象或潜台词确有必要时使用。\n\n## 可采用的规则\n\n逐条检查舞台指示：若它只替导演规定走位、替设计师指定无关细节，或替演员规定不影响理解的语气，就改写为人物的欲望、障碍或动作骨架；保留读者理解场景所必需的信息，给未来合作者留下诠释空间。\n\n## 适用边界\n\n这是面向舞台剧而非电影／电视剧本的英语创作讲义，主要反映作者的制作协作观点，不是统一格式标准。开场、静默动作场景或必须澄清潜台词的段落，可以需要更长或更具体的指示。"
+    },
+    {
+      "id": "llm-grant-writing-rules",
+      "title": "Ten simple rules to leverage large language models for getting grants",
+      "author": "Elizabeth Seckel; Brandi Y. Stephens; Fatima Rodriguez",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863",
+      "catalog_urls": [
+        "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011863"
+      ],
+      "kind": "fulltext",
+      "license": "CC-BY-4.0",
+      "license_evidence_url": "https://journals.plos.org/ploscompbiol/s/licenses-and-copyright",
+      "license_marker": "Creative Commons Attribution 4.0 International (CC BY)",
+      "reviewed_on": "2026-12-01",
+      "markers": [
+        "Rule 1:",
+        "Rule 3:",
+        "Rule 5:",
+        "Rule 10:",
+        "Table 1.",
+        "References"
+      ],
+      "min_chars": 7000,
+      "scope_note": "范围：仅归档 Seckel、Stephens 与 Rodriguez 于 2024-03-01 发表于 PLOS Computational Biology 20(3):e1011863 的这一篇单页文章，保留正文、Table 1、参考文献和链接；图片为远程链接，不是离线媒体包。文章页注明 Creative Commons Attribution License；PLOS 当前许可政策说明 PLOS 文章采用 CC BY 4.0，除非另有说明。文章中的资助机构 AI 政策示例来自 2024 年，不能当作当前规定；实际申请须核对当期资助公告、AI 披露与数据隐私要求。"
     }
   ]
 }
