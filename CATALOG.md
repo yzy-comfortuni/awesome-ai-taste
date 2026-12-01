@@ -2,7 +2,7 @@
 
 [返回首页](README.md)。按任务查阅；每项包含用途、具体规则和原文出处。[使用说明](USAGE.md)、[示例](examples/README.md)和[勘误](ERRATA.md)按需查阅。
 
-[界面设计](#界面设计) · [文字表达](#文字表达) · [软件工程文档](#软件工程文档) · [专利写作](#专利写作) · [学术论文](#学术论文) · [科研项目申请](#科研项目申请) · [小说写作](#小说写作) · [诗歌写作](#诗歌写作) · [歌词写作](#歌词写作) · [剧本写作](#剧本写作) · [图表与图解](#图表与图解) · [动画与视频](#动画与视频) · [演示文稿](#演示文稿) · [学术海报](#学术海报)
+[界面设计](#界面设计) · [文字表达](#文字表达) · [软件工程文档](#软件工程文档) · [专利写作](#专利写作) · [技术报告](#技术报告) · [学术论文](#学术论文) · [科研项目申请](#科研项目申请) · [小说写作](#小说写作) · [诗歌写作](#诗歌写作) · [歌词写作](#歌词写作) · [剧本写作](#剧本写作) · [图表与图解](#图表与图解) · [动画与视频](#动画与视频) · [演示文稿](#演示文稿) · [学术海报](#学术海报)
 
 ## 界面设计
 
@@ -141,6 +141,12 @@
 - [Keep a Changelog 2.0](https://github.com/olivierlacan/keep-a-changelog) — Olivier Lacan 的软件变更日志写作约定，按用户影响整理六类变更，并区分持续记录与单次发布说明；适用于软件项目 CHANGELOG，不是发布公告模板。[正文](https://github.com/olivierlacan/keep-a-changelog/blob/main/source/en/2.0.0/index.html.md) · [MIT 许可](https://github.com/olivierlacan/keep-a-changelog/blob/main/LICENSE)
 
   **规则：** 功能计划移除时，先在一个版本的 `Deprecated` 项中写明预计移除的版本；只在后续版本真正删除时列为 `Removed`，让用户有时间迁移。[出处](https://keepachangelog.com/en/2.0.0/#ignoring-deprecations)
+
+## 技术报告
+
+- [GB/T 7713.3-2014《科技报告编写规则》](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E2BA32B0F5E570E5844A9E7E2D42393F) — 现行中国国家标准，规范科技报告的组成、编写与编排；适用于中国科技报告，不替代学科细则、项目要求与保密审查。[正文](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E2BA32B0F5E570E5844A9E7E2D42393F) · [科技部说明](https://www.most.cn/ztzl/jlkjbg/kjbgxxjl/201409/t20140915_115564.html)
+
+  **规则：** 先把科技报告拆成前置、正文、结尾三部分；正文自拟标题并分章、节，按“引言—主体—结论与建议—参考文献”组织，摘要和目次留在前置部分。[出处](https://www.most.cn/ztzl/jlkjbg/kjbgxxjl/201409/t20140915_115564.html)
 
 ## 专利写作
 
