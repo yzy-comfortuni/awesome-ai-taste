@@ -174,6 +174,11 @@ class PageTests(unittest.TestCase):
         with self.assertRaises(m.ArchiveError):
             m.url_ok('https://www.playwrightsrealm.org.evil.example/aspiring-playwrights-articles/format-and-function-3-stage-directions')
 
+    def test_reviewed_iso_technical_report_host_and_unreviewed_lookalike(self):
+        m.url_ok('https://www.iso.org/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf')
+        with self.assertRaises(m.ArchiveError):
+            m.url_ok('https://www.iso.org.evil.example/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf')
+
     def test_reviewed_samr_technical_report_host_and_unreviewed_lookalike(self):
         m.url_ok('https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=E2BA32B0F5E570E5844A9E7E2D42393F')
         with self.assertRaises(m.ArchiveError):
