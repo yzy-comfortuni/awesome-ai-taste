@@ -148,6 +148,10 @@
 
   **规则：** 先把科技报告拆成前置、正文、结尾三部分；正文自拟标题并分章、节，按“引言—主体—结论与建议—参考文献”组织，摘要和目次留在前置部分。[出处](https://www.most.cn/ztzl/jlkjbg/kjbgxxjl/201409/t20140915_115564.html)
 
+- [Drafting Technical Reports: practical guidance](https://www.iso.org/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf) — ISO Technical Report（TR）起草指南，区分信息性报告与规范性文件；仅适用于 ISO 标准交付物，不是一般研发报告或中国科技报告的通用模板。[正文](https://www.iso.org/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf)
+
+  **规则：** 起草 ISO TR 时逐句检查：不要把 `shall`、`should`、`may` 或命令式指令写成报告自身规定；引用其他标准时精确交叉引用，并说明要求来自被引用标准。[出处](https://www.iso.org/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf#page=2)
+
 ## 专利写作
 
 - [WIPO Patent Drafting Manual](https://www.wipo.int/publications/en/details.jsp?id=4706) — 世界知识产权组织的专利撰写手册，用实例讲权利要求层次、术语、说明书支持与附图；适合跨法域起草训练，具体申请仍须核对目标专利局现行规则。[说明书支持（第六单元第 10 节）](https://www.wipo.int/edocs/pubdocs/zh/wipo-pub-867-23-zh-wipo-patent-drafting-manual.pdf#page=108) <!-- article-copy --> · [Markdown 阅读索引](vendor/articles/wipo-patent-drafting-manual.md)<!-- /article-copy -->
