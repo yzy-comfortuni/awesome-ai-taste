@@ -29,6 +29,7 @@ HOSTS = {'developers.google.com', 'journals.plos.org', 'www.digital.go.jp',
          'poets.org', 'johnaugust.com', 'www.craftscicom.org', 'www.wipo.int',
          'www.epo.org', 'www.uspto.gov', 'owl.purdue.edu',
          'emmadarwin.substack.com', 'www.animationmentor.com', 'cognitect.com',
+         'www.iso.org',
          'www.berklee.edu', 'www.unr.edu', 'www.notmfa.com', 'pmc.ncbi.nlm.nih.gov', 'www.cnipa.gov.cn', 'openstd.samr.gov.cn', 'www.playwrightsrealm.org'}
 # This article has its own explicit copyright waiver; this is not a site-wide grant.
 REVIEWED_PUBLIC_DOMAIN = {
