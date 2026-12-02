@@ -1281,6 +1281,21 @@
         "https://www.most.cn/ztzl/jlkjbg/kjbgxxjl/201409/t20140915_115564.html"
       ],
       "summary": "## 中文摘要\n\nGB/T 7713.3-2014《科技报告编写规则》规定科技报告的组成、组织与编排，适用于印刷型、缩微型和电子版科技报告。国家标准全文公开系统目前将其标为“现行”，发布日期为2014-05-06，实施日期为2014-11-01。科技部对该标准的说明将科技报告分为前置、正文和结尾三部分：前置部分包括封面、题名页、辑要页、摘要、目次等；正文部分包括引言、主体、结论与建议、参考文献；结尾部分包括附录、索引和封底。正文需自拟标题，按照技术论文写作思路分章、节。\n\n## 可采用的检查方法\n\n先把科技报告拆成前置、正文、结尾三部分；正文自拟标题并分章、节，按“引言—主体—结论与建议—参考文献”组织，摘要和目次放在前置部分。\n\n## 适用边界\n\n这是中国国家标准 GB/T 7713.3-2014 的摘要，不是标准全文。不同学科或领域可据此制定细则；具体项目还要遵守主管部门、项目合同和保密要求。它规范科技报告，不是学术论文或一般企业产品文档的统一模板。"
+    },
+    {
+      "id": "iso-drafting-technical-reports",
+      "title": "Drafting Technical Reports: practical guidance",
+      "author": "International Organization for Standardization (ISO)",
+      "url": "https://www.iso.org/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf",
+      "catalog_urls": [
+        "https://www.iso.org/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf"
+      ],
+      "kind": "summary",
+      "license": "© ISO；未确认全文再利用许可，仅保存独立中文编辑摘要",
+      "license_evidence_url": "https://www.iso.org/files/live/sites/isoorg/files/developing_standards/Drafting/Drafting-Technical-Reports-Practical-Guidance.pdf",
+      "reviewed_on": "2026-12-03",
+      "scope_note": "仅依据 ISO 官方单页 PDF《Drafting Technical Reports: practical guidance》撰写独立中文编辑摘要；不复制 PDF 正文、表格原文、版式或图片。该指南面向 ISO Technical Report（TR）的起草与审阅，强调 TR 的信息性性质；不适用于一般企业研发报告或中国 GB/T 7713.3 科技报告的全部编写要求。ISO/IEC Directives 现行版本应在具体起草时另行核对。ISO 未在该页面授予本仓库全文转载许可，因此只存摘要。",
+      "summary": "## 中文编辑摘要\n\nISO 的这份实务指南面向 ISO Technical Report（TR）的工作组、项目负责人、编辑和召集人。它强调 TR 是信息性文件，可用于描述某领域现状、汇编数据，或解释相关国际标准条款的理由；若内容本身要规定要求、建议、许可、测试程序或操作指令，就应考虑其他交付物类型，而不是把规范性内容塞进 TR。\n\n## 可采用的规则\n\n逐句检查 TR 的措辞：不要把 `shall`、`should`、`may` 或命令式指令写成 TR 自身的规定；描述事实、实践、证据和理由。引用其他标准时给出精确条款交叉引用，并明确要求来自被引用标准，而不是本 TR。\n\n## 适用边界\n\n这是 ISO Technical Report 这一特定标准交付物的起草指南，不是一般研发报告、项目总结或中国科技报告的通用格式。指南要求起草者核对现行 ISO/IEC Directives Part 1 与 Part 2。未取得全文再利用许可，本仓库只保存中文编辑摘要，不转载 PDF 全文。"
     }
   ]
 }
